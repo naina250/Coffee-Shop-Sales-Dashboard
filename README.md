@@ -10,7 +10,7 @@ This project analyzes coffee shop sales data using Microsoft Excel.
 - Slicers
 
 ## 📊 Dashboard Preview
-![Dashboard](Coffe_Shop_Dashboard_Image.png)
+![Coffee-Shop-Sales-Dashboard](<Coffe Shop Dashboard Image.png>)
 
 ## 📈 Key Performance Indicators
 - **Total Sales:** $6,98,496
